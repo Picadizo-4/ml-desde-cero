@@ -1,1 +1,23 @@
-﻿.venv/
+﻿# Entorno virtual
+.venv/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+# Copias automáticas de Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno y claves (nunca a GitHub)
+.env
+kaggle.json
+
+# Datos y modelos (pueden ser muy pesados)
+data/
+*.joblib
+*.pkl
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+.vscode/
